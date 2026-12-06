@@ -1,0 +1,13 @@
+.DS_Store
+stage/
+state/
+build/
+backups/
+artifacts/
+resources/
+*.app/
+*.o
+*.a
+*.dylib
+*.icns
+*.zip
